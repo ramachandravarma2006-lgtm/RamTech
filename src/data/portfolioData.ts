@@ -202,6 +202,7 @@ export const PROJECTS: ProjectItem[] = [
       'Responsive mobile-first architecture with source on GitHub',
     ],
     tech: ['React', 'Three.js', 'Tailwind CSS', 'Framer Motion'],
+    liveUrl: 'https://ram-tech-delta.vercel.app/',
     githubUrl: 'https://github.com/steevejoseph0729-code/ram-3d-portfolio',
     accent: 'multi',
     motif: 'portfolio',
